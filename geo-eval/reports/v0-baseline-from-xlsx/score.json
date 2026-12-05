@@ -1,0 +1,52 @@
+{
+  "tag": "v0-baseline-from-xlsx",
+  "n_runs": 1,
+  "n_items": 94,
+  "unlabeled": 73,
+  "n_hard": 21,
+  "n_soft": 0,
+  "n_noise": 0,
+  "hard_acc": {
+    "mean": 1.0,
+    "stdev": 0.0,
+    "runs": [
+      1.0
+    ]
+  },
+  "soft_acc": null,
+  "overall_acc": {
+    "mean": 0.2234,
+    "stdev": 0.0,
+    "runs": [
+      0.2234
+    ]
+  },
+  "format_viol": {
+    "mean": 16,
+    "stdev": 0.0,
+    "runs": [
+      16
+    ]
+  },
+  "lexicon_rate": {
+    "mean": 0.0,
+    "stdev": 0.0,
+    "runs": [
+      0.0
+    ]
+  },
+  "instability_count": 0,
+  "regression_pass": true,
+  "regression_checked": 0,
+  "per_run": [
+    {
+      "file": "runs/v0-baseline-from-xlsx/r1.md",
+      "hard_acc": 1.0,
+      "soft_acc": null,
+      "overall_acc": 0.2234,
+      "format_viol": 16,
+      "lexicon_rate": 0.0,
+      "warnings": []
+    }
+  ]
+}
